@@ -278,7 +278,7 @@ If Mininet complains that Open vSwitch isn’t working, make sure it is
 installed and running:
 
 #+begin_src sh
-  sudo apt-get install openvswitch-switch
+  sudo apt-get install openvswitch-switch openvswitch-testcontroller
   sudo service openvswitch-switch start
 #+end_src
 
@@ -1000,8 +1000,8 @@ supports up to 16 individual switches.
 If you invoke the =Mininet()= constructor in your script without
 specifying a controller class, by default it will use the
 =Controller()= class to create an instance of the Stanford/OpenFlow
-reference controller, =controller=. Like =ovs-controller=, it turns
-your switches into simple learning switches, but if you have installed
+reference controller, =controller=. Like =ovs-controller= or =ovs-testcontroller=,
+it turns your switches into simple learning switches, but if you have installed
 controller using Mininet's =install.sh -f= script, the patched version
 of controller should support a large number of switches (up to 4096 in
 theory, but you'll probably max out your computing resources much
