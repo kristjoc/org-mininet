@@ -1,10 +1,9 @@
 #!/usr/bin/env python
 
 """
-Adapted from https://github.com/ssbgp/bird-mininet
-by <kristjoc@uio.no>
+Adapted from https://github.com/ssbgp/bird-mininet by <kristjoc@uio.no>
 
-Run this script: sudo python init_mn.py
+How to run: sudo -E python3 init_mn.py
 """
 
 
